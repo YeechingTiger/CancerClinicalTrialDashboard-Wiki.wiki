@@ -47,7 +47,7 @@ We categorized Disease Site Groups (DSGs) into 12 groups based on [UF Health Can
 The key standards that people who want to participate in a clinical trial study must meet or the characteristics they must have. These include inclusion criteria and exclusion criteria.
 
 #### Patient Enrollment Progress Diagram
-![Patient enrollment progress diagram](https://www.w3schools.com/images/picture.jpg?raw=true)
+![Patient enrollment progress diagram](https://github.com/YeechingTiger/CancerClinicalTrialDashboard-Wiki/blob/main/images/Figure1.png)
     
 #### Data Visualization
     XXX
@@ -73,7 +73,7 @@ The key standards that people who want to participate in a clinical trial study 
 - Linked UFHealth EHRs and tumor registry data (NOT AVALIABLE YET)
 - OnCore data: OnCore is a web-based clinical research management system that manages multiple aspects of clinical research, including protocols, participants, sponsor invoicing, billing, data, and specimens.
 
-![Patient enrollment progress diagram](https://www.w3schools.com/images/picture.jpg?raw=true)
+![Patient enrollment progress diagram](https://github.com/YeechingTiger/CancerClinicalTrialDashboard-Wiki/blob/main/images/Figure2.png)
 
 #### Comparison datasets
 - UFHealth (OneFlorida) linked with tumor registry 
